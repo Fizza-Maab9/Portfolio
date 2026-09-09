@@ -1,0 +1,189 @@
+/* =========================================================
+   GLOBAL
+========================================================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+
+  font-family: Arial, sans-serif;
+
+  transition:
+    background 0.4s ease,
+    color 0.4s ease;
+}
+
+
+/* =========================================================
+   APP
+========================================================= */
+
+.app {
+  min-height: 100vh;
+
+  width: 100%;
+
+  transition:
+    background-color 0.4s ease,
+    color 0.4s ease;
+}
+
+
+/* =========================================================
+   LIGHT MODE
+========================================================= */
+
+
+
+
+/* =========================================================
+   DARK MODE
+========================================================= */
+
+.app.dark-mode {
+
+  /* Background */
+
+  --bg-color: #050505;
+
+  /* Normal text */
+
+  --text-color: #ffffff;
+
+  /* Paragraph text */
+
+  --secondary-text: #999999;
+
+  /* Cards */
+
+  --card-bg: #101010;
+
+  /* Borders */
+
+  --border-color: #292929;
+
+  /* Red */
+
+  --red: #ff0000;
+
+  background-color: var(--bg-color);
+
+  color: var(--text-color);
+}
+
+
+/* =========================================================
+   IMPORTANT
+   NORMAL TEXT FOLLOWS THEME
+========================================================= */
+
+.app.light-mode .home-section {
+  background-color: #f7f7f7;
+
+  color: #111111;
+}
+
+
+.app.dark-mode .home-section {
+  background-color: #050505;
+
+  color: #ffffff;
+}
+
+
+/* =========================================================
+   HOME NORMAL TEXT
+========================================================= */
+
+/* Fizza */
+
+.app.light-mode .home-content h1 {
+  color: #111111;
+}
+
+.app.dark-mode .home-content h1 {
+  color: #ffffff;
+}
+
+
+/* Frontend */
+
+.app.light-mode .home-content h2 {
+  color: #111111;
+}
+
+.app.dark-mode .home-content h2 {
+  color: #ffffff;
+}
+
+
+/* =========================================================
+   RED TEXT
+   SAME IN BOTH THEMES
+========================================================= */
+
+/* Hello, I'm */
+
+.home-intro {
+  color: #e60000 !important;
+}
+
+
+/* Maab */
+
+.home-content h1 span {
+  color: #e60000 !important;
+}
+
+
+/* Developer */
+
+.home-content h2 span {
+  color: #e60000 !important;
+}
+
+
+/* =========================================================
+   VIEW MY WORK
+   SAME RED BUTTON IN BOTH THEMES
+========================================================= */
+
+.primary-btn {
+  background-color: var(--red);
+
+  color: #ffffff;
+
+  border-color: var(--red);
+}
+
+
+/* =========================================================
+   CONTACT ME
+   FOLLOWS THEME
+========================================================= */
+
+.app.light-mode .secondary-btn {
+  color: #111111;
+
+  border-color: #dddddd;
+}
+
+
+.app.dark-mode .secondary-btn {
+  color: #ffffff;
+
+  border-color: #292929;
+}
+
+.app.dark-mode .logo{
+  background-color: #ffffff; ;
+}

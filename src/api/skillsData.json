@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "name": "HTML",
+    "level": "Advanced",
+    "percentage": 90,
+    "icon": "🌐"
+  },
+  {
+    "id": 2,
+    "name": "CSS",
+    "level": "Advanced",
+    "percentage": 85,
+    "icon": "🎨"
+  },
+  {
+    "id": 3,
+    "name": "JavaScript",
+    "level": "Intermediate",
+    "percentage": 75,
+    "icon": "⚡"
+  },
+  {
+    "id": 4,
+    "name": "React",
+    "level": "Intermediate",
+    "percentage": 70,
+    "icon": "⚛️"
+  },
+  {
+    "id": 5,
+    "name": "Git & GitHub",
+    "level": "Intermediate",
+    "percentage": 70,
+    "icon": "🔗"
+  },
+  {
+    "id": 6,
+    "name": "Responsive Design",
+    "level": "Advanced",
+    "percentage": 85,
+    "icon": "📱"
+  }
+]
