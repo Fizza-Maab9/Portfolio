@@ -4,37 +4,38 @@
     "title": "WorldAtlas",
     "category": "React Project",
     "description": "A modern country explorer website where users can search and explore countries with useful information.",
-    "image": "/public/country.png",
+    "image": "/country.png",
     "technologies": ["React", "API", "CSS"],
     "liveUrl": "https://country-website-up5z.vercel.app/",
     "githubUrl": "https://country-website-up5z.vercel.app/"
   },
-  {
+   {
     "id": 2,
+    "title": "Portfolio Website",
+    "category": "Frontend Project",
+    "description": "A responsive personal portfolio website designed to showcase skills, projects and frontend development work.",
+    "image": "/portfolio.png",
+    "technologies": ["React", "React Router", "CSS"],
+    "liveUrl": "https://portfolio-4ndt.vercel.app/",
+    "githubUrl": "https://portfolio-4ndt.vercel.app/"
+  },
+  {
+    "id": 3,
     "title": "Netflix Series",
     "category": "React Project",
     "description": "A modern streaming-style website displaying movies and series with a clean and responsive interface.",
-    "image": "/public/netflix.png",
+    "image": "/netflix.png",
     "technologies": ["React", "JavaScript", "CSS"],
     "liveUrl": "https://netflix-series-muyh.vercel.app/",
     "githubUrl": "https://netflix-series-muyh.vercel.app/"
   },
-  {
-    "id": 3,
-    "title": "Portfolio Website",
-    "category": "Frontend Project",
-    "description": "A responsive personal portfolio website designed to showcase skills, projects and frontend development work.",
-    "image": "/projects/portfolio.png",
-    "technologies": ["React", "React Router", "CSS"],
-    "liveUrl": "#",
-    "githubUrl": "#"
-  },
+ 
   {
     "id": 4,
     "title": "Responsive Website",
     "category": "Web Design",
     "description": "A clean responsive website focused on modern UI, smooth animations and an excellent user experience.",
-    "image": "/projects/website.png",
+    "image": "/website.png",
     "technologies": ["HTML", "CSS", "JavaScript"],
     "liveUrl": "#",
     "githubUrl": "#"
