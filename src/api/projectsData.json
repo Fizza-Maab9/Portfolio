@@ -5,11 +5,11 @@
     "category": "React Project",
     "description": "A modern country explorer website where users can search and explore countries with useful information.",
     "image": "/country.png",
-    "technologies": ["React", "API", "CSS"],
+    "technologies": ["React", "JavaScript", "CSS"],
     "liveUrl": "https://country-website-up5z.vercel.app/",
     "githubUrl": "https://country-website-up5z.vercel.app/"
   },
-   {
+  {
     "id": 2,
     "title": "Portfolio Website",
     "category": "Frontend Project",
@@ -21,23 +21,22 @@
   },
   {
     "id": 3,
-    "title": "Netflix Series",
+    "title": "Cost Planner",
     "category": "React Project",
-    "description": "A modern streaming-style website displaying movies and series with a clean and responsive interface.",
-    "image": "/netflix.png",
+    "description": "A cost planning website that helps users estimate, plan and track project costs with a clean and easy-to-use interface.",
+    "image": "/cost.png",
     "technologies": ["React", "JavaScript", "CSS"],
-    "liveUrl": "https://netflix-series-muyh.vercel.app/",
-    "githubUrl": "https://netflix-series-muyh.vercel.app/"
+    "liveUrl": "https://cost-planner-83hy.vercel.app/",
+    "githubUrl": "https://cost-planner-83hy.vercel.app/"
   },
- 
   {
     "id": 4,
-    "title": "Responsive Website",
+    "title": "Restaurant Website",
     "category": "Web Design",
-    "description": "A clean responsive website focused on modern UI, smooth animations and an excellent user experience.",
-    "image": "/website.png",
-    "technologies": ["HTML", "CSS", "JavaScript"],
-    "liveUrl": "#",
-    "githubUrl": "#"
+    "description": "A modern and responsive restaurant website with an attractive menu section, smooth animations and a great user experience.",
+    "image": "/resturant.png",
+    "technologies": ["React", "CSS", "JavaScript"],
+    "liveUrl": "https://restaurant-website-nw1g.vercel.app/",
+    "githubUrl": "https://restaurant-website-nw1g.vercel.app/"
   }
 ]

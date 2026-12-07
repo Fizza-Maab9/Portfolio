@@ -118,6 +118,67 @@
 
 
 /* =========================================================
+   CATEGORY TABS
+========================================================= */
+
+.skills-tabs {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+
+  margin: -35px auto 45px;
+}
+
+
+.skills-tab {
+  padding: 10px 26px;
+
+  border-radius: 30px;
+
+  background: var(--card-bg, #f7f7f7);
+  color: var(--text-color, #111111);
+
+  border: 1px solid var(--border-color, #dddddd);
+
+  font-size: 14px;
+  font-weight: 700;
+
+  cursor: pointer;
+
+  transition: all 0.3s ease;
+}
+
+
+.skills-tab:hover {
+  border-color: var(--red, #e50914);
+  color: var(--red, #e50914);
+}
+
+
+.skills-tab.active {
+  background: var(--red, #e50914);
+  border-color: var(--red, #e50914);
+  color: #ffffff;
+}
+
+
+@media (max-width: 550px) {
+
+  .skills-tabs {
+    margin: -25px auto 35px;
+    gap: 8px;
+  }
+
+  .skills-tab {
+    padding: 8px 18px;
+    font-size: 13px;
+  }
+
+}
+
+
+/* =========================================================
    SKILLS LIST
 ========================================================= */
 
@@ -294,6 +355,16 @@
   font-size: 25px;
 
   transition: 0.45s ease;
+}
+
+
+.skill-img {
+  width: 28px;
+  height: 28px;
+
+  display: block;
+
+  object-fit: contain;
 }
 
 

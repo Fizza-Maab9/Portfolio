@@ -1,7 +1,17 @@
+import { useState } from "react";
 import skillsData from "../api/skillsData.json";
 import "./Skills.css";
 
+const categories = ["All", "Development", "Design"];
+
 const Skills = () => {
+  const [activeCategory, setActiveCategory] = useState("All");
+
+  const filteredSkills =
+    activeCategory === "All"
+      ? skillsData
+      : skillsData.filter((skill) => skill.category === activeCategory);
+
   return (
     <div>
       <section className="skills-section" id="skills">
@@ -20,9 +30,31 @@ const Skills = () => {
           <div className="skills-line"></div>
 
           <p className="skills-intro">
-            I continuously improve my technical skills by learning,
-            practicing and building real-world projects...
+            From building React applications to designing logos,
+            posters and user interfaces, I combine code and
+            creativity in every project.
           </p>
+
+        </div>
+
+
+        {/* Category Tabs */}
+        <div className="skills-tabs">
+
+          {categories.map((category) => (
+            <button
+              key={category}
+              type="button"
+              className={
+                activeCategory === category
+                  ? "skills-tab active"
+                  : "skills-tab"
+              }
+              onClick={() => setActiveCategory(category)}
+            >
+              {category}
+            </button>
+          ))}
 
         </div>
 
@@ -30,11 +62,11 @@ const Skills = () => {
         {/* Skills Cards */}
         <div className="skills-grid">
 
-          {skillsData.map((skill, index) => (
+          {filteredSkills.map((skill, index) => (
 
             <div
               className="skill-card"
-              key={skill.id}
+              key={`${activeCategory}-${skill.id}`}
               style={{
                 animationDelay: `${index * 0.12}s`,
               }}
@@ -44,7 +76,11 @@ const Skills = () => {
               <div className="skill-top">
 
                 <div className="skill-icon">
-                  {skill.icon}
+                  <img
+                    src={skill.icon}
+                    alt={skill.name}
+                    className="skill-img"
+                  />
                 </div>
 
                 <div className="skill-title">

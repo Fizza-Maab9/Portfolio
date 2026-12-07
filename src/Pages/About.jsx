@@ -1,6 +1,14 @@
-
 import { Link } from "react-router-dom";
 import "./About.css";
+
+const tools = [
+  "React",
+  "JavaScript",
+  "Figma",
+  "Canva",
+  "Illustrator",
+  "Photoshop",
+];
 
 const About = () => {
   return (
@@ -18,8 +26,8 @@ const About = () => {
 
           <div className="about-image-box">
             <img
-              src="/about.png"
-              alt="About Me"
+              src="/F2.png"
+              alt="Fizza Maab"
             />
           </div>
 
@@ -38,22 +46,34 @@ const About = () => {
           <div className="about-line"></div>
 
           <h2>
-            I'm a Passionate <span>Frontend Developer</span>
+            I'm a <span>Frontend Developer</span> &{" "}
+            <span>Graphic Designer Expert</span>
           </h2>
 
           <p className="about-description">
-            I’m a passionate Frontend Developer who loves creating
-            modern, responsive and user-friendly websites. I enjoy
-            turning ideas into beautiful and interactive digital
-            experiences.
+            I build modern, responsive and user-friendly websites
+            with React, turning ideas into fast and interactive
+            digital experiences.
           </p>
 
           <p className="about-description">
-            I work with modern web technologies and continuously
-            improve my skills by building real-world projects.
-            My goal is to create websites that look great and
-            provide a smooth user experience.
+            Along with coding, I design logos, posters, social media
+            posts and user interfaces using Canva, Figma, Adobe
+            Illustrator and Photoshop. This mix of code and
+            creativity helps me deliver websites that look great
+            and work smoothly.
           </p>
+
+
+          {/* =========================
+              TOOLS
+          ========================= */}
+
+          <ul className="about-tools">
+            {tools.map((tool) => (
+              <li key={tool}>{tool}</li>
+            ))}
+          </ul>
 
 
           {/* =========================
@@ -64,14 +84,14 @@ const About = () => {
 
             <div className="about-info-card">
               <span>01</span>
-              <h3>Creative</h3>
-              <p>Modern & unique ideas</p>
+              <h3>Development</h3>
+              <p>React & responsive websites</p>
             </div>
 
             <div className="about-info-card">
               <span>02</span>
-              <h3>Responsive</h3>
-              <p>Works on every screen</p>
+              <h3>Design</h3>
+              <p>Logos, posters & UI</p>
             </div>
 
             <div className="about-info-card">

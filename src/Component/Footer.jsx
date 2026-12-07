@@ -94,7 +94,7 @@ const Footer = () => {
           <div className="social-links">
 
             <a
-              href="https://github.com/"
+              href="https://github.com/Fizza-Maab9"
               target="_blank"
               rel="noreferrer"
             >
@@ -102,7 +102,7 @@ const Footer = () => {
             </a>
 
             <a
-              href="https://www.linkedin.com/"
+              href="https://www.linkedin.com/in/fizza-maab-541a60434/"
               target="_blank"
               rel="noreferrer"
             >

@@ -50,7 +50,7 @@ Message: ${message}`;
             <div className="contact-image-glow"></div>
 
             <img
-              src="/contact.png"
+              src="/F3.png"
               alt="Fizza"
               className="contact-image"
             />

@@ -1,7 +1,30 @@
+import { useState, useEffect } from "react";
 import { Link } from "react-router-dom";
 import "./Home.css";
 
+const roles = ["Frontend Developer", "Graphic Designer Expert"];
+
+const tools = [
+  "React",
+  "JavaScript",
+  "Figma",
+  "Canva",
+  "Illustrator",
+  "Photoshop",
+];
+
 const Home = () => {
+  const [roleIndex, setRoleIndex] = useState(0);
+
+  // Role text changes every 2.5 seconds
+  useEffect(() => {
+    const timer = setInterval(() => {
+      setRoleIndex((i) => (i + 1) % roles.length);
+    }, 2500);
+
+    return () => clearInterval(timer);
+  }, []);
+
   return (
     <section className="home-section">
 
@@ -20,17 +43,30 @@ const Home = () => {
         </h1>
 
         <h2>
-          Frontend <span>Developer</span>
+          <span key={roleIndex} className="role-text">
+            {roles[roleIndex]}
+          </span>
         </h2>
 
         <p className="home-description">
-          I create modern, responsive and user-friendly websites
-          using React, JavaScript, HTML and CSS.
+          I build modern, responsive React websites and create
+          eye-catching graphic designs, from logos and posters
+          to social media and branding.
         </p>
 
-        <button className="home-buttons">
 
-          {/* View My Work */}
+        {/* Tools */}
+
+        <ul className="home-tools">
+          {tools.map((tool) => (
+            <li key={tool}>{tool}</li>
+          ))}
+        </ul>
+
+
+        {/* Buttons */}
+
+        <div className="home-buttons">
 
           <Link
             to="/projects"
@@ -38,16 +74,13 @@ const Home = () => {
             View My Work
           </Link>
 
-
-          {/* Contact Me */}
-
           <Link
             to="/contact"
             className="secondary-btn">
             Contact Me
           </Link>
 
-        </button>
+        </div>
 
       </div>
 
@@ -63,9 +96,17 @@ const Home = () => {
         <div className="image-circle">
 
           <img
-            src="/home.png"
+            src="/F1.png"
             alt="Fizza Maab"
           />
+
+          <span className="image-badge badge-top">
+            💻 Frontend Developer
+          </span>
+
+          <span className="image-badge badge-bottom">
+            🎨 Graphic Designer
+          </span>
 
         </div>
 
