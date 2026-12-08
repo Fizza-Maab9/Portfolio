@@ -1,26 +1,16 @@
 [
   {
     "id": 1,
-    "title": "WorldAtlas",
-    "category": "React Project",
-    "description": "A modern country explorer website where users can search and explore countries with useful information.",
-    "image": "/country.png",
-    "technologies": ["React", "JavaScript", "CSS"],
-    "liveUrl": "https://country-website-up5z.vercel.app/",
-    "githubUrl": "https://country-website-up5z.vercel.app/"
-  },
-  {
-    "id": 2,
     "title": "Portfolio Website",
     "category": "Frontend Project",
     "description": "A responsive personal portfolio website designed to showcase skills, projects and frontend development work.",
     "image": "/portfolio.png",
     "technologies": ["React", "React Router", "CSS"],
-    "liveUrl": "https://portfolio-4ndt.vercel.app/",
-    "githubUrl": "https://portfolio-4ndt.vercel.app/"
+    "liveUrl": "https://portfolio-fi5e.vercel.app/",
+    "githubUrl": "https://portfolio-fi5e.vercel.app/"
   },
   {
-    "id": 3,
+    "id": 2,
     "title": "Cost Planner",
     "category": "React Project",
     "description": "A cost planning website that helps users estimate, plan and track project costs with a clean and easy-to-use interface.",
@@ -30,7 +20,7 @@
     "githubUrl": "https://cost-planner-83hy.vercel.app/"
   },
   {
-    "id": 4,
+    "id": 3,
     "title": "Restaurant Website",
     "category": "Web Design",
     "description": "A modern and responsive restaurant website with an attractive menu section, smooth animations and a great user experience.",
@@ -38,5 +28,15 @@
     "technologies": ["React", "CSS", "JavaScript"],
     "liveUrl": "https://restaurant-website-nw1g.vercel.app/",
     "githubUrl": "https://restaurant-website-nw1g.vercel.app/"
+  },
+  {
+    "id": 4,
+    "title": "WorldAtlas",
+    "category": "React Project",
+    "description": "A modern country explorer website where users can search and explore countries with useful information.",
+    "image": "/country.png",
+    "technologies": ["React", "JavaScript", "CSS"],
+    "liveUrl": "https://country-website-up5z.vercel.app/",
+    "githubUrl": "https://country-website-up5z.vercel.app/"
   }
 ]
